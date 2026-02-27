@@ -1,0 +1,17 @@
+# EditorConfig is awesome: https://editorconfig.org
+
+# top-most EditorConfig file
+root = true
+
+# Unix-style newlines with a newline ending every file
+[*]
+end_of_line = lf
+insert_final_newline = true
+charset = utf-8
+indent_style = space
+
+[*.{py,toml,rs}]
+indent_size = 4
+
+[*.{cc,cxx,cpp}]
+indent_size = 2
